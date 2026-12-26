@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "id": "zteplus-runtime",
+  "name": "ZTEPlus 通用运行底座",
+  "version": "1.0.0",
+  "revision": 1,
+  "min_host_version": "2.1.0",
+  "description": "面向社区插件的通用运行时底座（Lua 5.1 安全沙箱 + httpd / fetch / json / kv / notify 微工具集）：一次安装供所有社区轻量插件共用，单插件仅 6–20 KiB，独立进程与 cgroup 隔离。",
+  "author": "ZTEPlus Official",
+  "homepage": "https://github.com/MiohalationM/zteplus-plugin-runtime",
+  "arch": "arm64",
+  "kind": "runtime",
+  "entry": "bin/zteplus-runtime",
+  "entry_mode": "xz_runtime"
+}
