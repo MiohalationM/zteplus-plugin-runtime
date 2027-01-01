@@ -1,4 +1,16 @@
-# zteplus-plugin-runtime（ZTEPlus 通用运行底座）
+# zteplus-plugin-runtime（已归档 · 已合并至 `zteplus-plugin-box`）
+
+> [!WARNING]
+> **本仓库已归档下架。** 为避免 256 MiB 紧凑内存路由器上同时安装两套底座导致 `/var/run/zteplus/.exec-cache` 空间翻倍，全部开放通用运行底座源码、Bug 修复与新能力（`v1.1.0+`：8 个通用微工具 `lua` / `httpd` / `proxy` / `qr` / `fetch` / `json` / `kv` / `notify`、Lua 5.1 安全沙箱、宿主只读 `traffic()`/`dns()`/`system()` 桥、受控反代与 WebSocket/管理端 SSE）已合并至唯一官方公共底座：
+>
+> 👉 **[`MiohalationM/zteplus-plugin-box`（`v2.6.0+`）](https://github.com/MiohalationM/zteplus-plugin-box)**
+>
+> - **已有用户**：在 ZTEPlus 插件页直接安装或升级 **`zteplus-box` `v2.6.0+`** 即可，可按需卸载旧版 `zteplus-runtime`。
+> - **社区插件开发者**：请将 `manifest.json` 依赖声明统一指向 `zteplus-box`（`>= 2.6.0`），开发指南与模板见 [ZTEPlus 插件索引](https://github.com/MiohalationM/zteplus/tree/main/plugins) 与 [`lua-starter`](https://github.com/MiohalationM/zteplus/tree/main/plugins/lua-starter)。
+
+---
+
+## 历史说明
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
